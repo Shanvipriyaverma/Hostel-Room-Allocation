@@ -1,0 +1,5 @@
+# Hostel Room Allocation Data - do not edit manually
+STUDENT|334|shanvi|3
+STUDENT|11334|shanvi priya verma|3
+PENDING|11334|1795774707450
+PENDING|334|1795778097664
